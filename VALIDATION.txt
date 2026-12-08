@@ -1,0 +1,56 @@
+WHEN SNOW MEETS PLANTS — VERIFICATION RECORD
+Completed 8 December 2026
+
+DATA INTEGRITY
+PASS — All 60 tree readings and 10 hedge readings matched against raw-data.csv.
+PASS — Zone means independently recalculated from decimal source values.
+PASS — Original raw-data.csv and tree-summary.csv remain byte-identical. data.js and data.json now contain researcher-corrected plant metadata and ordering; all numerical fields remain unchanged.
+PASS — All 11 original JPEG photographs are byte-identical to the supplied project.
+PASS — Display rounding corrected for decimal half values (e.g. 0.475 -> 0.48, 5.575 -> 5.58).
+PASS — E01 zeros retained, undefined 0/0 ratio preserved, unmeasured hedge side kept qualitative.
+
+BROWSER INTERACTIONS
+PASS — All 60 tree sampling points clicked and their displayed ID/depth checked against original values.
+PASS — All 10 hedge index points clicked and checked against original depths.
+PASS — Number/depth map switch, keyboard Enter on tree point and Space on hedge plot point.
+PASS — E01 sensitivity inclusion/exclusion; group filtering; profile-point details; legend highlighting; clickable bar readouts.
+PASS — Selected-tree table (12 rows), whole-tree table (5 x 12 readings), hedge table (10 rows), tree summary table.
+PASS — All 16 disclosure sections opened successfully.
+PASS — Photograph dialog opened and closed, including Escape on mobile; comparison slider output updated.
+PASS — Seven evidence cards and five ecology topics changed their displayed content.
+PASS — Ecology depth slider endpoints changed the snow cover and explanatory text.
+PASS — In-page source link expanded references before navigation.
+PASS — Vertical run visibly released, intercepted and deposited particles.
+PASS — Horizontal run visibly released and deposited particles and moved some out of the scene.
+PASS — Tree form, canopy/hedge density, snowfall intensity, wind strength and reversal controls exercised.
+PASS — Pause froze counts; restart cleared the run while retaining settings; reset restored defaults.
+PASS — Global pause stopped motion and displayed the appropriate Play control.
+PASS — No browser console errors or warnings during final checks.
+
+LAYOUT AND ASSETS
+PASS — Visual inspection of desktop (1440 x 1000), medium-width and phone layouts.
+PASS — At 390 px and final 320 px widths, document width matched viewport width; expanded raw tables scroll within their containers.
+PASS — Final 320 px checks included D01 and long E02 botanical labels.
+PASS — No broken loaded image elements found.
+PASS — Every local script, stylesheet, dataset and asset returned HTTP 200 with exact matching file bytes.
+PASS — Local image/script/download paths and in-page links resolve.
+
+OFFLINE AND ACCESSIBILITY REVIEW
+PASS — No remote script, stylesheet, font, package, fetch, XMLHttpRequest, module import or backend dependency.
+PASS — data.js loads before app.js using ordinary local scripts.
+PASS — Static CSS and JS review confirms prefers-reduced-motion guards, paused initial animation state when requested, and preference-change handling.
+PASS — Controls have accessible names, visible focus states and persistent selected-point readouts; tables have header associations.
+
+VERIFICATION LIMITS
+The connected preview browser permits HTTP/HTTPS only and rejected direct file:// navigation. Actual double-click opening on Windows could not be tested here. The site was built without file-origin-restricted APIs and audited for offline dependencies.
+The native browser download event did not report completion in this environment. All three downloadable files were separately fetched over local HTTP and verified byte-for-byte; their links carry the download attribute. Originals are also included in the folder.
+The operating-system reduced-motion preference was reviewed in code rather than changed on the user's computer. The manual motion pause was exercised in the browser.
+No GitHub Pages deployment or remote hosting was performed.
+
+PLANT LABEL UPDATE — 8 December 2026
+E01: Cedrus deodara (雪松); E02: Pinus tabuliformis (油松).
+D01 and D02: Styphnolobium japonicum (国槐).
+Display and JSON order: E01, E02, D01, D02, D03.
+Source: researcher’s explicit correction; D03 and hedge uncertainty retained.
+PASS — JavaScript syntax; data.js/JSON agreement; all tree numerical fields and hedge data unchanged by ID; original photographs and both CSV files unchanged.
+The full browser checks above describe the preceding build. This narrow metadata/order revision received focused data and syntax checks, not a repeated full interaction run.
