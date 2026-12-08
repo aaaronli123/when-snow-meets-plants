@@ -5,6 +5,8 @@ const $=id=>document.getElementById(id);
 const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
 const fixed=(v,n=2)=>(Math.round((Number(v)+1e-10)*10**n)/10**n).toFixed(n);
 const zones=['Interior','Canopy edge','Nominal open'];
+const zoneDistances=D.treeSampling.zoneDistancesCm;
+const pointDistance=i=>zoneDistances[Math.floor(i/4)];
 const zoneColors=['#47775c','#a67b3e','#537f99'];
 const treeColors={E01:'#526b4e',D01:'#547e9a',D02:'#9b713d',D03:'#82688d',E02:'#173e31'};
 const trees=D.trees.map(t=>({...t,means:[0,1,2].map(z=>mean(t.values.slice(z*4,z*4+4)))}));
@@ -18,13 +20,14 @@ const shortNames={E01:'Deodar cedar',E02:'Chinese pine',D01:'Scholar tree',D02:'
 let tree=trees[0],point=1,mapMode='points';
 function pointSelect(n){
  point=n;const i=n-1;
- $('pointDetail').innerHTML=`<span class="sample-id">${tree.id}-${String(n).padStart(2,'0')}</span><div class="depth-value">${fixed(tree.values[i],1)}<span>cm</span></div><p class="sample-meta">${D.directions[i%4]} · ${zones[Math.floor(i/4)]}<br>Original measured depth</p>`;
+ $('pointDetail').innerHTML=`<span class="sample-id">${tree.id}-${String(n).padStart(2,'0')}</span><div class="depth-value">${fixed(tree.values[i],1)}<span>cm</span></div><p class="sample-meta">${D.directions[i%4]} · ${zones[Math.floor(i/4)]}<br><strong>${pointDistance(i)} cm from trunk center</strong><br>Original measured snow depth</p>`;
  document.querySelectorAll('#treeMap .point').forEach(el=>{const on=+el.dataset.point===n;el.classList.toggle('selected',on);el.setAttribute('aria-pressed',String(on))});
 }
 function heatColor(v){const t=v/7.4;return `rgb(${Math.round(229-193*t)},${Math.round(237-162*t)},${Math.round(240-142*t)})`}
 function drawTree(){
  let s=`<circle cx="230" cy="220" r="172" fill="none" stroke="#bccfc3" stroke-dasharray="2 7"/><circle cx="230" cy="220" r="119" fill="#dae6dc" stroke="#98b49f" stroke-dasharray="5 5"/><circle cx="230" cy="220" r="64" fill="#ccddce" stroke="#9db9a3" stroke-dasharray="3 5"/><g stroke="#a6bdae" stroke-width="1"><path d="M230 35V405M45 220H415"/></g><circle cx="230" cy="220" r="14" fill="#8b7355"/><circle cx="230" cy="220" r="7" fill="none" stroke="#b49c79"/><g fill="#5b7766" font-size="12" text-anchor="middle"><text x="230" y="17">NORTH</text><text x="437" y="224">E</text><text x="230" y="432">SOUTH</text><text x="23" y="224">W</text></g>`;
- [64,119,172].forEach((r,z)=>{for(let d=0;d<4;d++){const n=z*4+d+1,x=230+r*Math.sin(d*Math.PI/2),y=220-r*Math.cos(d*Math.PI/2),v=tree.values[n-1];s+=`<g class="point" data-point="${n}" role="button" tabindex="0" aria-pressed="false" aria-label="${tree.id} point ${n}, ${D.directions[d]}, ${zones[z]}, ${v} centimetres"><title>${tree.id}-${String(n).padStart(2,'0')}: ${v} cm</title><circle cx="${x}" cy="${y}" r="20" fill="${mapMode==='depth'?heatColor(v):zoneColors[z]}"/><text x="${x}" y="${y}" style="fill:${mapMode==='depth'&&v<3.5?'#193f33':'#fff'}">${mapMode==='depth'?fixed(v,1):n}</text></g>`}});
+ [64,119,172].forEach((r,z)=>{for(let d=0;d<4;d++){const n=z*4+d+1,x=230+r*Math.sin(d*Math.PI/2),y=220-r*Math.cos(d*Math.PI/2),v=tree.values[n-1];s+=`<g class="point" data-point="${n}" role="button" tabindex="0" aria-pressed="false" aria-label="${tree.id} point ${n}, ${D.directions[d]}, ${zones[z]}, ${pointDistance(n-1)} centimetres from trunk center, snow depth ${v} centimetres"><title>${tree.id}-${String(n).padStart(2,'0')}: snow ${v} cm; ${pointDistance(n-1)} cm from trunk center</title><circle cx="${x}" cy="${y}" r="20" fill="${mapMode==='depth'?heatColor(v):zoneColors[z]}"/><text x="${x}" y="${y}" style="fill:${mapMode==='depth'&&v<3.5?'#193f33':'#fff'}">${mapMode==='depth'?fixed(v,1):n}</text></g>`}});
+ s+=`<g fill="#36594e" font-size="13" text-anchor="middle">${[64,119,172].map((r,i)=>`<text x="${230+r*.707}" y="${220-r*.707}">${zoneDistances[i]} cm</text>`).join('')}</g>`;
  $('treeMap').innerHTML=s;
  document.querySelectorAll('#treeMap .point').forEach(el=>keyboardClick(el,()=>pointSelect(+el.dataset.point)));
  $('mapLegend').innerHTML=mapMode==='points'?zones.map((z,i)=>`<span><i style="background:${zoneColors[i]}"></i>${z}</span>`).join(''):'<span>0 cm</span><span class="heat-gradient"></span><span>7.4 cm</span><span>Recorded depth only</span>';
@@ -38,9 +41,9 @@ function selectTree(id){
  const rotated=id.startsWith('D');$('treePhotoButton').classList.toggle('rotate-photo',rotated);
  $('treeCaption').textContent=`Figure 3${String.fromCharCode(97+['E01','E02','D01','D02','D03'].indexOf(id))}. ${id}. Researcher field photograph${rotated?'; rotated for viewing':''}.`;
  $('treeObserved').textContent=observations[id];$('treeIdentification').textContent=tree.identification;
- $('treeStats').innerHTML=tree.means.map((v,i)=>`<div class="zone-stat"><span>${zones[i]} mean</span><b>${fixed(v)} cm</b></div>`).join('');
- $('treeCaution').textContent=id==='E01'?'All twelve zeros are retained. Nearby snow is visible; the nominal open baseline is uncertain. Relative depth is undefined (0/0).':id==='E02'?'The edge is the shallowest zone. Nominal open depths range from 0 to 7.3 cm; this is not a simple radial gradient.':'Zone means increase outward. Individual points vary; neither exact distances nor a causal canopy effect were measured.';
- $('selectedTreeTable').innerHTML=table(['Point','Zone','Direction','Depth / cm'],tree.values.map((v,i)=>[`${id}-${String(i+1).padStart(2,'0')}`,zones[Math.floor(i/4)],D.directions[i%4],fixed(v,1)]));
+ $('treeStats').innerHTML=tree.means.map((v,i)=>`<div class="zone-stat"><span>${zones[i]} mean<br><small>${zoneDistances[i]} cm from center</small></span><b>${fixed(v)} cm</b></div>`).join('');
+ $('treeCaution').textContent=id==='E01'?'All twelve zeros are retained. Nearby snow is visible; the nominal open baseline is uncertain. Relative depth is undefined (0/0).':id==='E02'?'The edge is the shallowest zone. Nominal open depths range from 0 to 7.3 cm; this is not a simple radial gradient.':'Zone means increase outward. Individual points vary; canopy boundaries and a causal canopy effect were not established.';
+ $('selectedTreeTable').innerHTML=table(['Point','Zone','Direction','From trunk center / cm','Snow depth / cm'],tree.values.map((v,i)=>[`${id}-${String(i+1).padStart(2,'0')}`,zones[Math.floor(i/4)],D.directions[i%4],pointDistance(i),fixed(v,1)]));
  drawTree();
 }
 $('treeTabs').innerHTML=trees.map(t=>`<button data-id="${t.id}" aria-pressed="false"><b>${t.id}</b><span>${shortNames[t.id]}</span></button>`).join('');
@@ -48,7 +51,7 @@ document.querySelectorAll('#treeTabs button').forEach(b=>b.onclick=()=>selectTre
 $('numberMode').onclick=()=>{mapMode='points';activate($('numberMode'),true);activate($('depthMode'),false);drawTree()};
 $('depthMode').onclick=()=>{mapMode='depth';activate($('numberMode'),false);activate($('depthMode'),true);drawTree()};
 selectTree(tree.id);
-$('treeTable').innerHTML=table(['Tree',...Array.from({length:12},(_,i)=>`P${i+1}`)],trees.map(t=>[t.id,...t.values.map(v=>fixed(v,1))]));
+$('treeTable').innerHTML=table(['Tree',...Array.from({length:12},(_,i)=>`P${i+1}<br>${pointDistance(i)} cm from center`)],trees.map(t=>[t.id,...t.values.map(v=>fixed(v,1))]));
 $('summaryTable').innerHTML=table(['Tree','Interior / cm','Edge / cm','Open / cm','Open − interior / cm','Relative depth'],trees.map(t=>[t.id,...t.means.map(v=>fixed(v)),fixed(t.delta),t.relative===null?'Undefined (0/0)':`${fixed(t.relative,1)}%`]));
 $('pairedFinding').textContent=`${fixed(mean(trees.filter(t=>t.group==='Deciduous').map(t=>t.delta)))} cm`;
 let highlight=null;
@@ -71,7 +74,7 @@ function renderProfiles(){
  $('profiles').innerHTML=svg+'</svg>';
  $('profileLegend').innerHTML=ts.map(t=>`<button data-id="${t.id}" aria-pressed="${highlight===t.id}" class="${highlight===t.id?'active':''}"><i style="background:${treeColors[t.id]}"></i>${t.id}</button>`).join('');
  document.querySelectorAll('#profileLegend button').forEach(b=>b.onclick=()=>{highlight=highlight===b.dataset.id?null:b.dataset.id;renderProfiles()});
- document.querySelectorAll('.profile-point').forEach(p=>{const show=()=>{const t=trees.find(t=>t.id===p.dataset.tree),z=+p.dataset.zone;$('profileTooltip').textContent=`${t.id} · ${zones[z]}: ${fixed(t.means[z])} cm (mean of 4 points)`};p.onmouseenter=show;p.onfocus=show;keyboardClick(p,show)});
+ document.querySelectorAll('.profile-point').forEach(p=>{const show=()=>{const t=trees.find(t=>t.id===p.dataset.tree),z=+p.dataset.zone;$('profileTooltip').textContent=`${t.id} · ${zones[z]} · ${zoneDistances[z]} cm from trunk center: snow ${fixed(t.means[z])} cm (mean of 4 points)`};p.onmouseenter=show;p.onfocus=show;keyboardClick(p,show)});
  $('profileTooltip').textContent=highlight?`${highlight} highlighted. Select its legend label again to restore all lines.`:'Hover, focus or click a point to inspect its mean.';
 }
 $('exclude').onchange=renderComparison;$('profileFilter').onchange=()=>{highlight=null;renderProfiles()};renderComparison();

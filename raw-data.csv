@@ -1,72 +1,72 @@
-﻿sample_id,vegetation_group,point,zone,direction,depth_cm,record_type
-E01,Evergreen conifer,1,Under canopy,North,0,measured
-E01,Evergreen conifer,2,Under canopy,East,0,measured
-E01,Evergreen conifer,3,Under canopy,South,0,measured
-E01,Evergreen conifer,4,Under canopy,West,0,measured
-E01,Evergreen conifer,5,Canopy edge,North,0,measured
-E01,Evergreen conifer,6,Canopy edge,East,0,measured
-E01,Evergreen conifer,7,Canopy edge,South,0,measured
-E01,Evergreen conifer,8,Canopy edge,West,0,measured
-E01,Evergreen conifer,9,Open ground,North,0,measured
-E01,Evergreen conifer,10,Open ground,East,0,measured
-E01,Evergreen conifer,11,Open ground,South,0,measured
-E01,Evergreen conifer,12,Open ground,West,0,measured
-D01,Deciduous,1,Under canopy,North,3,measured
-D01,Deciduous,2,Under canopy,East,3.7,measured
-D01,Deciduous,3,Under canopy,South,4.2,measured
-D01,Deciduous,4,Under canopy,West,4,measured
-D01,Deciduous,5,Canopy edge,North,5.2,measured
-D01,Deciduous,6,Canopy edge,East,2.8,measured
-D01,Deciduous,7,Canopy edge,South,4.5,measured
-D01,Deciduous,8,Canopy edge,West,5.5,measured
-D01,Deciduous,9,Open ground,North,6.2,measured
-D01,Deciduous,10,Open ground,East,6.2,measured
-D01,Deciduous,11,Open ground,South,4.8,measured
-D01,Deciduous,12,Open ground,West,6,measured
-D02,Deciduous,1,Under canopy,North,3.2,measured
-D02,Deciduous,2,Under canopy,East,4.3,measured
-D02,Deciduous,3,Under canopy,South,4.5,measured
-D02,Deciduous,4,Under canopy,West,3.8,measured
-D02,Deciduous,5,Canopy edge,North,5,measured
-D02,Deciduous,6,Canopy edge,East,3.9,measured
-D02,Deciduous,7,Canopy edge,South,4.2,measured
-D02,Deciduous,8,Canopy edge,West,5.8,measured
-D02,Deciduous,9,Open ground,North,6,measured
-D02,Deciduous,10,Open ground,East,6.4,measured
-D02,Deciduous,11,Open ground,South,4.5,measured
-D02,Deciduous,12,Open ground,West,5.7,measured
-D03,Deciduous,1,Under canopy,North,4.3,measured
-D03,Deciduous,2,Under canopy,East,4,measured
-D03,Deciduous,3,Under canopy,South,4,measured
-D03,Deciduous,4,Under canopy,West,4.3,measured
-D03,Deciduous,5,Canopy edge,North,5.5,measured
-D03,Deciduous,6,Canopy edge,East,4.8,measured
-D03,Deciduous,7,Canopy edge,South,4.8,measured
-D03,Deciduous,8,Canopy edge,West,5.3,measured
-D03,Deciduous,9,Open ground,North,3.8,measured
-D03,Deciduous,10,Open ground,East,5.9,measured
-D03,Deciduous,11,Open ground,South,5.1,measured
-D03,Deciduous,12,Open ground,West,6.3,measured
-E02,Evergreen conifer,1,Under canopy,North,0.3,measured
-E02,Evergreen conifer,2,Under canopy,East,4,measured
-E02,Evergreen conifer,3,Under canopy,South,4,measured
-E02,Evergreen conifer,4,Under canopy,West,0,measured
-E02,Evergreen conifer,5,Canopy edge,North,0,measured
-E02,Evergreen conifer,6,Canopy edge,East,0,measured
-E02,Evergreen conifer,7,Canopy edge,South,1.2,measured
-E02,Evergreen conifer,8,Canopy edge,West,0.7,measured
-E02,Evergreen conifer,9,Open ground,North,0,measured
-E02,Evergreen conifer,10,Open ground,East,2.2,measured
-E02,Evergreen conifer,11,Open ground,South,0.5,measured
-E02,Evergreen conifer,12,Open ground,West,7.3,measured
-H01,Hedge,1,Snow-bearing side,Not recorded,3.2,measured
-H01,Hedge,2,Snow-bearing side,Not recorded,2.7,measured
-H01,Hedge,3,Snow-bearing side,Not recorded,5.6,measured
-H01,Hedge,4,Snow-bearing side,Not recorded,7.4,measured
-H01,Hedge,5,Snow-bearing side,Not recorded,3.9,measured
-H01,Hedge,6,Snow-bearing side,Not recorded,4.3,measured
-H01,Hedge,7,Snow-bearing side,Not recorded,2.8,measured
-H01,Hedge,8,Snow-bearing side,Not recorded,2.9,measured
-H01,Hedge,9,Snow-bearing side,Not recorded,3.2,measured
-H01,Hedge,10,Snow-bearing side,Not recorded,4.2,measured
-H01,Hedge,,Opposite side,Not recorded,,qualitative: no snow observed; no point measurements
+﻿sample_id,vegetation_group,point,zone,direction,depth_cm,record_type,distance_from_trunk_center_cm
+E01,Evergreen conifer,1,Under canopy,North,0,measured,10
+E01,Evergreen conifer,2,Under canopy,East,0,measured,10
+E01,Evergreen conifer,3,Under canopy,South,0,measured,10
+E01,Evergreen conifer,4,Under canopy,West,0,measured,10
+E01,Evergreen conifer,5,Canopy edge,North,0,measured,25
+E01,Evergreen conifer,6,Canopy edge,East,0,measured,25
+E01,Evergreen conifer,7,Canopy edge,South,0,measured,25
+E01,Evergreen conifer,8,Canopy edge,West,0,measured,25
+E01,Evergreen conifer,9,Open ground,North,0,measured,60
+E01,Evergreen conifer,10,Open ground,East,0,measured,60
+E01,Evergreen conifer,11,Open ground,South,0,measured,60
+E01,Evergreen conifer,12,Open ground,West,0,measured,60
+D01,Deciduous,1,Under canopy,North,3,measured,10
+D01,Deciduous,2,Under canopy,East,3.7,measured,10
+D01,Deciduous,3,Under canopy,South,4.2,measured,10
+D01,Deciduous,4,Under canopy,West,4,measured,10
+D01,Deciduous,5,Canopy edge,North,5.2,measured,25
+D01,Deciduous,6,Canopy edge,East,2.8,measured,25
+D01,Deciduous,7,Canopy edge,South,4.5,measured,25
+D01,Deciduous,8,Canopy edge,West,5.5,measured,25
+D01,Deciduous,9,Open ground,North,6.2,measured,60
+D01,Deciduous,10,Open ground,East,6.2,measured,60
+D01,Deciduous,11,Open ground,South,4.8,measured,60
+D01,Deciduous,12,Open ground,West,6,measured,60
+D02,Deciduous,1,Under canopy,North,3.2,measured,10
+D02,Deciduous,2,Under canopy,East,4.3,measured,10
+D02,Deciduous,3,Under canopy,South,4.5,measured,10
+D02,Deciduous,4,Under canopy,West,3.8,measured,10
+D02,Deciduous,5,Canopy edge,North,5,measured,25
+D02,Deciduous,6,Canopy edge,East,3.9,measured,25
+D02,Deciduous,7,Canopy edge,South,4.2,measured,25
+D02,Deciduous,8,Canopy edge,West,5.8,measured,25
+D02,Deciduous,9,Open ground,North,6,measured,60
+D02,Deciduous,10,Open ground,East,6.4,measured,60
+D02,Deciduous,11,Open ground,South,4.5,measured,60
+D02,Deciduous,12,Open ground,West,5.7,measured,60
+D03,Deciduous,1,Under canopy,North,4.3,measured,10
+D03,Deciduous,2,Under canopy,East,4,measured,10
+D03,Deciduous,3,Under canopy,South,4,measured,10
+D03,Deciduous,4,Under canopy,West,4.3,measured,10
+D03,Deciduous,5,Canopy edge,North,5.5,measured,25
+D03,Deciduous,6,Canopy edge,East,4.8,measured,25
+D03,Deciduous,7,Canopy edge,South,4.8,measured,25
+D03,Deciduous,8,Canopy edge,West,5.3,measured,25
+D03,Deciduous,9,Open ground,North,3.8,measured,60
+D03,Deciduous,10,Open ground,East,5.9,measured,60
+D03,Deciduous,11,Open ground,South,5.1,measured,60
+D03,Deciduous,12,Open ground,West,6.3,measured,60
+E02,Evergreen conifer,1,Under canopy,North,0.3,measured,10
+E02,Evergreen conifer,2,Under canopy,East,4,measured,10
+E02,Evergreen conifer,3,Under canopy,South,4,measured,10
+E02,Evergreen conifer,4,Under canopy,West,0,measured,10
+E02,Evergreen conifer,5,Canopy edge,North,0,measured,25
+E02,Evergreen conifer,6,Canopy edge,East,0,measured,25
+E02,Evergreen conifer,7,Canopy edge,South,1.2,measured,25
+E02,Evergreen conifer,8,Canopy edge,West,0.7,measured,25
+E02,Evergreen conifer,9,Open ground,North,0,measured,60
+E02,Evergreen conifer,10,Open ground,East,2.2,measured,60
+E02,Evergreen conifer,11,Open ground,South,0.5,measured,60
+E02,Evergreen conifer,12,Open ground,West,7.3,measured,60
+H01,Hedge,1,Snow-bearing side,Not recorded,3.2,measured,
+H01,Hedge,2,Snow-bearing side,Not recorded,2.7,measured,
+H01,Hedge,3,Snow-bearing side,Not recorded,5.6,measured,
+H01,Hedge,4,Snow-bearing side,Not recorded,7.4,measured,
+H01,Hedge,5,Snow-bearing side,Not recorded,3.9,measured,
+H01,Hedge,6,Snow-bearing side,Not recorded,4.3,measured,
+H01,Hedge,7,Snow-bearing side,Not recorded,2.8,measured,
+H01,Hedge,8,Snow-bearing side,Not recorded,2.9,measured,
+H01,Hedge,9,Snow-bearing side,Not recorded,3.2,measured,
+H01,Hedge,10,Snow-bearing side,Not recorded,4.2,measured,
+H01,Hedge,,Opposite side,Not recorded,,qualitative: no snow observed; no point measurements,

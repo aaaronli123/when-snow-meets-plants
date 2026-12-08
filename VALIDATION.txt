@@ -4,7 +4,7 @@ Completed 8 December 2026
 DATA INTEGRITY
 PASS — All 60 tree readings and 10 hedge readings matched against raw-data.csv.
 PASS — Zone means independently recalculated from decimal source values.
-PASS — Original raw-data.csv and tree-summary.csv remain byte-identical. data.js and data.json now contain researcher-corrected plant metadata and ordering; all numerical fields remain unchanged.
+PASS — Original raw-data-original.csv and tree-summary.csv remain byte-identical. raw-data.csv adds researcher-supplied tree distances. data.js and data.json now contain researcher-corrected plant metadata and ordering; all existing snow-depth values and statistics remain unchanged.
 PASS — All 11 original JPEG photographs are byte-identical to the supplied project.
 PASS — Display rounding corrected for decimal half values (e.g. 0.475 -> 0.48, 5.575 -> 5.58).
 PASS — E01 zeros retained, undefined 0/0 ratio preserved, unmeasured hedge side kept qualitative.
@@ -54,3 +54,10 @@ Display and JSON order: E01, E02, D01, D02, D03.
 Source: researcher’s explicit correction; D03 and hedge uncertainty retained.
 PASS — JavaScript syntax; data.js/JSON agreement; all tree numerical fields and hedge data unchanged by ID; original photographs and both CSV files unchanged.
 The full browser checks above describe the preceding build. This narrow metadata/order revision received focused data and syntax checks, not a repeated full interaction run.
+
+TRUNK-CENTER DISTANCE UPDATE
+All five trees: points 1–4 at 10 cm; 5–8 at 25 cm; 9–12 at 60 cm from trunk center.
+Distances added to point details, accessible map labels, schematic ring labels, zone summaries, raw tables, CSV and JSON; methods/limitations updated consistently.
+Hedge distances remain unrecorded and are blank in the CSV. Original zone labels remain nominal because canopy boundaries were not measured.
+Original source CSV preserved as raw-data-original.csv. Original snow-depth values, tree statistics and photographs unchanged.
+This narrow revision received syntax, data-integrity and focused generated-markup checks; the earlier full browser checks were not repeated.
