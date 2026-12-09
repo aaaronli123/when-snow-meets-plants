@@ -17,18 +17,18 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0
+        4.2,
+        4.8,
+        5.3,
+        5.6
       ],
       "means": [
-        0,
-        0,
-        0
+        0.0,
+        0.0,
+        4.975
       ],
-      "relative": null,
-      "delta": 0
+      "relative": 0.0,
+      "delta": 4.975
     },
     {
       "id": "E02",
@@ -40,25 +40,25 @@
       "photo": "assets/e02.jpg",
       "values": [
         0.3,
-        4,
-        4,
+        2.0,
+        1.7,
         0,
         0,
         0,
         1.2,
         0.7,
-        0,
-        2.2,
-        0.5,
-        7.3
+        3.8,
+        5.2,
+        6.5,
+        5.3
       ],
       "means": [
-        2.075,
+        1.0,
         0.475,
-        2.5
+        5.2
       ],
-      "relative": 83.0,
-      "delta": 0.4249999999999998
+      "relative": 19.23076923076923,
+      "delta": 4.2
     },
     {
       "id": "D01",
@@ -175,9 +175,9 @@
   },
   "groupMeans": {
     "Evergreen conifer": [
-      1.0375,
+      0.5,
       0.2375,
-      1.25
+      5.0875
     ],
     "Deciduous": [
       3.941666666666667,
@@ -233,5 +233,14 @@
     ],
     "source": "Sampling distances and trunk-center reference supplied by the researcher after the initial project brief.",
     "canopyBoundaryStatus": "Not measured; inherited zone labels do not establish the canopy edge or unobstructed open ground."
+  },
+  "evergreenReadingCorrection": {
+    "date": "2026-12-09",
+    "source": "Researcher-supplied screenshots of corrected E01 and E02 measurement records.",
+    "scope": [
+      "E01",
+      "E02"
+    ],
+    "note": "Supersedes evergreen snow-depth values in the initial supplied dataset. Other measurements and sampling distances are unchanged."
   }
 }

@@ -1,6 +1,6 @@
 ﻿id,group,under_cm,edge_cm,open_cm,open_minus_under_cm,relative_depth_percent
-E01,Evergreen conifer,0,0,0,0,
+E01,Evergreen conifer,0.0,0.0,4.975,4.975,0.0
 D01,Deciduous,3.725,4.5,5.8,2.0749999999999997,64.22413793103449
 D02,Deciduous,3.95,4.725,5.65,1.7000000000000002,69.91150442477876
 D03,Deciduous,4.15,5.1,5.275,1.125,78.67298578199052
-E02,Evergreen conifer,2.075,0.475,2.5,0.4249999999999998,83.0
+E02,Evergreen conifer,1.0,0.475,5.2,4.2,19.23076923076923

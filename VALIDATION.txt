@@ -1,3 +1,11 @@
+LATEST DATA CORRECTION — 9 December 2026
+E01 values: 0, 0, 0, 0, 0, 0, 0, 0, 4.2, 4.8, 5.3, 5.6 cm.
+E02 values: 0.3, 2.0, 1.7, 0, 0, 0, 1.2, 0.7, 3.8, 5.2, 6.5, 5.3 cm.
+Source: the researcher’s two correction screenshots.
+Zone means: E01 0 / 0 / 4.975; E02 1 / 0.475 / 5.2; evergreen group 0.5 / 0.2375 / 5.0875 cm.
+Current relative depths: E01 0%; E02 19.230769%.
+The checks below describe earlier versions; statements about unchanged evergreen values or an undefined E01 ratio are historical and superseded. This revision passed focused checks against the supplied corrections: all 60 generated tree readouts, CSV/JSON agreement, zone and group means, relative depths, and E01 sensitivity rendering. The 46 deciduous/hedge readings, species labels, sampling distances, photographs, CSS, hedge/ecology/lab sections and simulation code are unchanged. A full browser run was not repeated.
+
 WHEN SNOW MEETS PLANTS — VERIFICATION RECORD
 Completed 8 December 2026
 
