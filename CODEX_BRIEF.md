@@ -17,7 +17,7 @@ Researcher: Aaron Li · Environmental Science Field Investigation · Beijing, De
 - E01 (deodar cedar, researcher-confirmed): all 12 readings 0.00 cm. The notes show snow on foliage and no snow directly beneath it. The nominal open points are also recorded as zero even though nearby snow is visible in the photograph. Preserve all zeros, flag the local baseline, and do not infer complete interception. Relative depth is undefined (0/0).
 - E02 (pine): inner 2.075 cm, edge 0.475 cm, open 2.500 cm. Point 12 (west, open) is 7.3 cm; point 9 (north, open) is zero. The edge is the shallowest zone, not the interior. Relative interior depth 83.0% of nominal open baseline. These spatial contrasts suggest heterogeneous deposition or post-snowfall processes; not a clean radial gradient.
 - D01: 3.725, 4.500, 5.800 cm; relative 64.2%; open minus inner 2.075 cm.
-- D02 (Chinese scholar tree, researcher-confirmed): 3.950, 4.725, 5.650 cm; relative 69.9%; open minus inner 1.700 cm.
+- D02 (ginkgo, researcher-confirmed): 3.950, 4.725, 5.650 cm; relative 69.9%; open minus inner 1.700 cm.
 - D03: 4.150, 5.100, 5.275 cm; relative 78.7%; open minus inner 1.125 cm.
 - All three deciduous trees show increasing zone means from interior to edge to open. Their group means (equally weighted trees) are 3.94, 4.78, 5.58 cm. Mean paired open-minus-inner difference 1.63 cm. Group open mean and interior mean differ by approximately 29.3% of the group open mean; this is a depth difference, not a measured interception efficiency.
 - The two evergreen trees have group means 1.04, 0.24, 1.25 cm. The evergreen interior mean is descriptively about 73.7% lower than the deciduous interior mean, but open-ground means also differ sharply (1.25 vs 5.58 cm). Thus tree type is confounded with local site conditions. Do not treat this contrast as a causal effect or statistically significant result. Provide a toggle to exclude E01 as a sensitivity view, not a deletion: E02 still has shallower interior snow (2.08 cm) than the deciduous mean (3.94 cm), yet its open baseline is lower. Ratios actually show E02 retains a larger fraction of its local open depth than the three deciduous trees; do not claim evergreen interception is proven.
@@ -33,12 +33,12 @@ Researcher: Aaron Li · Environmental Science Field Investigation · Beijing, De
 **Conclusion:** Snow cover was spatially uneven in the sampled urban vegetation. The most consistent measured pattern was the increase in mean snow depth from the canopy interior to open ground at all three deciduous trees. Evergreen sites had lower absolute depths in this dataset but also very different local open-ground baselines. The hedge showed an obvious side-to-side contrast, though only one side was measured quantitatively. These observations support vegetation structure as a plausible contributor to local snow heterogeneity, without separating its effects from weather, site conditions or human disturbance. A stronger follow-up would sample more independently selected trees and hedges, record canopy cover, canopy boundaries, wind history, hedge point distances and sunlight, and repeat measurements immediately after snowfall and during melting. Snow-water equivalent would help distinguish mass from depth. No significance test or causal estimate is justified by this small observational dataset.
 
 ## Plant labels / uncertainty
-Updated from the researcher’s correction on 8 December 2026. These identifications supersede the initial labels. Display order: E01, E02, D01, D02, D03, keeping the evergreen specimens together.
+Updated from the researcher’s latest correction on 9 December 2026. These identifications supersede the initial labels. Display order: E01, E02, D01, D02, D03, keeping the evergreen specimens together.
 
 - E01: Deodar cedar — Cedrus deodara (雪松), researcher-confirmed.
 - E02: Chinese pine — Pinus tabuliformis (油松), researcher-confirmed.
-- D01 and D02: Chinese scholar tree — Styphnolobium japonicum (国槐), researcher-confirmed; two individuals of the same species.
-- D03: Unidentified deciduous tree (未定种落叶乔木); identification remains uncertain.
+- D01 and D03: Chinese scholar tree — Styphnolobium japonicum (国槐), researcher-confirmed; two individuals of the same species.
+- D02: Ginkgo — Ginkgo biloba (银杏), researcher-confirmed; a deciduous gymnosperm.
 - H01: Evergreen broadleaf hedge (常绿阔叶灌木), possible Euonymus japonicus (大叶黄杨); not confirmed. [4] provides local context, not specimen verification.
 
 Botanical nomenclature context: [Kew, Styphnolobium japonicum](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1119529-2); [iPlant, Cedrus deodara](https://www.iplant.cn/info/xuesong?t=b). These sources establish names, not the identities of the photographed specimens; those corrections come from the researcher.

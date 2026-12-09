@@ -47,11 +47,11 @@ The native browser download event did not report completion in this environment.
 The operating-system reduced-motion preference was reviewed in code rather than changed on the user's computer. The manual motion pause was exercised in the browser.
 No GitHub Pages deployment or remote hosting was performed.
 
-PLANT LABEL UPDATE — 8 December 2026
+PLANT LABEL UPDATE — revised 9 December 2026
 E01: Cedrus deodara (雪松); E02: Pinus tabuliformis (油松).
-D01 and D02: Styphnolobium japonicum (国槐).
+D01 and D03: Styphnolobium japonicum (国槐). D02: Ginkgo biloba (银杏).
 Display and JSON order: E01, E02, D01, D02, D03.
-Source: researcher’s explicit correction; D03 and hedge uncertainty retained.
+Source: researcher’s latest explicit correction; hedge identification uncertainty retained.
 PASS — JavaScript syntax; data.js/JSON agreement; all tree numerical fields and hedge data unchanged by ID; original photographs and both CSV files unchanged.
 The full browser checks above describe the preceding build. This narrow metadata/order revision received focused data and syntax checks, not a repeated full interaction run.
 
@@ -61,3 +61,6 @@ Distances added to point details, accessible map labels, schematic ring labels, 
 Hedge distances remain unrecorded and are blank in the CSV. Original zone labels remain nominal because canopy boundaries were not measured.
 Original source CSV preserved as raw-data-original.csv. Original snow-depth values, tree statistics and photographs unchanged.
 This narrow revision received syntax, data-integrity and focused generated-markup checks; the earlier full browser checks were not repeated.
+
+9 DECEMBER 2026 SPECIES CORRECTION
+D01 and D03 are Chinese scholar tree (国槐); D02 is ginkgo (银杏). Updated tabs, specimen details, identification notes, dataset metadata and documentation. E01/E02 grouping, all 70 snow depths, statistics, sampling distances and photographs remain unchanged. Focused generated-label/data checks and JavaScript syntax checks performed; no full browser rerun for this metadata-only revision.

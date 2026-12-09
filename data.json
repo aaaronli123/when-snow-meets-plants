@@ -66,7 +66,7 @@
       "name": "Chinese scholar tree",
       "latin": "Styphnolobium japonicum",
       "chinese": "国槐",
-      "identification": "Researcher-confirmed identification, updated from the researcher’s correction on 8 December 2026.",
+      "identification": "Researcher-confirmed identification, updated from the researcher’s correction on 9 December 2026.",
       "photo": "assets/d01.jpg",
       "values": [
         3,
@@ -93,10 +93,10 @@
     {
       "id": "D02",
       "group": "Deciduous",
-      "name": "Chinese scholar tree",
-      "latin": "Styphnolobium japonicum",
-      "chinese": "国槐",
-      "identification": "Researcher-confirmed identification, updated from the researcher’s correction on 8 December 2026.",
+      "name": "Ginkgo",
+      "latin": "Ginkgo biloba",
+      "chinese": "银杏",
+      "identification": "Researcher-confirmed identification, updated from the researcher’s correction on 9 December 2026. Ginkgo is a deciduous gymnosperm.",
       "photo": "assets/d02.jpg",
       "values": [
         3.2,
@@ -123,10 +123,10 @@
     {
       "id": "D03",
       "group": "Deciduous",
-      "name": "Unidentified deciduous tree B",
-      "latin": "Species undetermined",
-      "chinese": "未定种落叶乔木 B",
-      "identification": "Winter photograph does not establish a species.",
+      "name": "Chinese scholar tree",
+      "latin": "Styphnolobium japonicum",
+      "chinese": "国槐",
+      "identification": "Researcher-confirmed identification, updated from the researcher’s correction on 9 December 2026.",
       "photo": "assets/d03.jpg",
       "values": [
         4.3,
